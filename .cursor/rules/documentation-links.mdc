@@ -1,0 +1,34 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+# Rule Type
+Always
+
+# Rule Description
+Reference documentation that defines best practices, layout conventions, and utility usage for this project.
+
+## Primary Documentation
+
+Use the official SupaStarter documentation for any code generated for this project:
+
+https://supastarter.dev/docs/nextjs
+
+It includes patterns and guidance on:
+- Project layout and folder responsibilities
+- How to use Supabase, Auth, and Database helpers
+- Theming, UI conventions, and layout structure
+- Recommended patterns for client/server modules
+- Integration with payments, mailing, and storage
+
+Cursor must refer to these patterns before generating backend handlers, hooks, auth logic, or UI layout.
+
+## Additional References
+
+For UI and styling, use:
+- TailwindCSS: https://tailwindcss.com/docs
+- ShadCN/UI: https://ui.shadcn.com/docs
+- Radix UI: https://www.radix-ui.com/docs/primitives
+
+Use these references only in context of frontend components built inside `packages/app/`.

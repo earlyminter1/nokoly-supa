@@ -1,0 +1,43 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+# Rule Type
+Always
+
+# Rule Description
+This rule defines the project structure and folder responsibilities for the Nokoly project using the SupaStarter monorepo setup. Cursor must follow these structure constraints and avoid modifying protected files or logic unless explicitly instructed.
+
+## Folder Responsibilities
+
+- `packages/app/`: Contains the Next.js App Router frontend. All frontend-only code such as UI components, pages, hooks, and layout logic must be added here. Cursor is allowed to edit and create files in this folder.
+
+- `packages/ai/`: Handles AI-related logic such as ElevenLabs voice generation or story AI logic. Cursor may add new isolated utility modules here when asked, but should not modify existing code.
+
+- `packages/api/`: Contains API route handlers. Cursor is allowed to create new routes here when prompted, but must not modify existing handlers unless explicitly directed.
+
+- `packages/auth/`: Contains authentication setup and helpers. Do not modify this folder. Authentication is assumed to be stable and manually configured.
+
+- `packages/database/`: Contains the database schema, migrations, and auto-generated types. Never modify this folder with Cursor. Schema changes must be handled manually.
+
+- `packages/i18n/`: Contains translation files and internationalization logic. Cursor must not edit this folder.
+
+- `packages/logs/`: Contains logging setup and utilities. This folder should remain untouched.
+
+- `packages/mail/`: Handles mail providers and email templates. Do not modify without explicit instruction.
+
+- `packages/payments/`: Contains payment logic such as LemonSqueezy integration. Cursor should not edit this folder.
+
+- `packages/storage/`: File storage and image upload providers. Cursor can add helper functions here if needed, but should not modify existing integrations.
+
+- `packages/utils/`: General utility functions. Cursor may add new utility functions in this folder but should avoid changing existing logic unless specifically asked.
+
+- `config/`: Runtime and environment configuration. Cursor must never edit any files in this directory.
+
+## Enforcement Notes
+
+- All UI development must happen inside `packages/app/`
+- Backend logic is divided and modularized across the `packages/` folders
+- Do not copy or duplicate logic across layers (e.g., AI logic must stay out of frontend)
+- Cursor must follow this separation of concerns to maintain codebase scalability and integrity

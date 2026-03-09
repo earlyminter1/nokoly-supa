@@ -1,0 +1,26 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+# Rule Type
+Always
+
+# Rule Description
+Protect SupaStarter core boilerplate files and config structure from unintended edits by Cursor.
+
+## ⛔ Do Not Allow Cursor to Edit These Files/Folders:
+
+- `config/**/*`
+- `packages/**/*`
+- `lib/**/*`
+- `.env`, `.env.local`, `.env.example`
+- `middleware.ts`
+- `.editorconfig`
+- `.vscode/`
+- `.github/`
+- `pnpm-workspace.yaml`, `pnpm-lock.yaml`, `package.json`
+- `turbo.json`
+
+These are core files for Supabase, deployment, workspace config, shared libraries, and authentication setup.  
+**Manual edits only – Cursor must not modify or auto-generate content in these paths.**
